@@ -1,0 +1,6 @@
+﻿appointment_id,age,days_until_appointment,distance_km,previous_appointments,previous_no_shows,sms_reminder,department,appointment_day,time_slot
+2001,35,5,8.5,3,1,1,General,Monday,Morning
+2002,24,12,4.2,0,0,1,Dental,Tuesday,Afternoon
+2003,56,2,15.0,6,2,0,Heart,Wednesday,Evening
+2004,42,8,7.3,2,0,1,Skin,Thursday,Morning
+2005,29,20,12.5,4,2,0,Eye,Friday,Afternoon
